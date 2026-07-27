@@ -46,8 +46,3 @@ If you find this repository helpful, please consider supporting it:
 📘 **Follow my Facebook Page**  
 > [https://www.facebook.com/share/17AWYxCZs9/](https://www.facebook.com/profile.php?id=61576440213303)
 
-Your support motivates me to continue creating free frontend UI components and learning resources for the community. ❤️
-
----
-
-Made with ❤️ by **Ramel Dev**
